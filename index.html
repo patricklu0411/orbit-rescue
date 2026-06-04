@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Project navigation">
+    <a class="logo-link" href="#play">Orbit Rescue</a>
+    <div>
+      <a href="#play">Play</a>
+      <a href="#about">About</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#submit">Submit</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="play" class="mission-shell">
+      <div class="command-deck" aria-label="Orbit Rescue game">
+      <header class="top-bar">
+        <div class="brand-block">
+          <span class="eyebrow">Post-AP CSA AI Coding Project</span>
+          <h1>Orbit Rescue</h1>
+          <p>Recover energy pods, dodge storm debris, and survive long enough to stabilize the orbital station.</p>
+        </div>
+        <div class="control-cluster" aria-label="Game controls">
+          <button id="startButton" type="button">Start</button>
+          <button id="pauseButton" type="button">Pause</button>
+          <button id="resetButton" type="button">Reset</button>
+          <button id="muteButton" type="button" aria-pressed="false">Sound</button>
+        </div>
+      </header>
+
+      <div class="hud" aria-label="Game statistics">
+        <div><span>Score</span><strong id="scoreValue">0</strong></div>
+        <div><span>Pods</span><strong id="podsValue">0/10</strong></div>
+        <div><span>Shield</span><strong id="shieldValue">100%</strong></div>
+        <div><span>Combo</span><strong id="comboValue">x1</strong></div>
+        <div><span>Charge</span><strong id="chargeValue">0%</strong></div>
+        <div><span>Time</span><strong id="timeValue">03:00</strong></div>
+        <div><span>Mode Best</span><strong id="highScoreValue">0</strong></div>
+      </div>
+
+      <div class="stage-wrap">
+        <canvas id="gameCanvas" width="1280" height="720" aria-label="Orbit Rescue interactive play field"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-copy">
+            <span class="eyebrow">Mission Briefing</span>
+            <h2>Stabilize the station</h2>
+            <p>Collect 10 energy pods or survive until the 3-minute mission timer ends. Grab charge cores and press Space at full charge to blast nearby meteors.</p>
+            <div class="mode-picker" aria-label="Difficulty mode">
+              <button class="mode-option active" data-mode="easy" type="button">Easy</button>
+              <button class="mode-option" data-mode="medium" type="button">Medium</button>
+              <button class="mode-option" data-mode="hard" type="button">Hard</button>
+              <button class="mode-option" data-mode="extreme" type="button">Extreme</button>
+            </div>
+            <p id="modeDescription" class="mode-description">Easy starts slower with fewer meteors and more room to learn the controls.</p>
+            <div class="overlay-actions">
+              <button id="overlayButton" type="button">Launch Mission</button>
+              <button id="overlayRestartButton" type="button" class="secondary-action">Restart</button>
+            </div>
+          </div>
+        </div>
+        <div class="touch-pad" aria-hidden="true">
+          <button data-touch="up" type="button">Up</button>
+          <div>
+            <button data-touch="left" type="button">Left</button>
+            <button data-touch="dash" type="button">Dash</button>
+            <button data-touch="blast" type="button">Blast</button>
+            <button data-touch="right" type="button">Right</button>
+          </div>
+          <button data-touch="down" type="button">Down</button>
+        </div>
+      </div>
+      </div>
+
+    <aside class="intel-panel" aria-label="Mission information">
+      <section>
+        <h2>Controls</h2>
+        <ul>
+          <li>Move with WASD or arrow keys.</li>
+          <li>Dash with Shift.</li>
+          <li>Blast with Space when charge is full.</li>
+          <li>Pause with P.</li>
+          <li>Restart with R.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Mission Systems</h2>
+        <div class="system-grid">
+          <div><span>Mode</span><strong id="modeValue">Easy</strong></div>
+          <div><span>Pods</span><strong>+score</strong></div>
+          <div><span>Shield Cells</span><strong>repair</strong></div>
+          <div><span>Dash</span><strong>escape</strong></div>
+          <div><span>Charge Cores</span><strong>blast</strong></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Mission Log</h2>
+        <ol id="eventLog" class="event-log">
+          <li>Awaiting launch command.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Build Notes</h2>
+        <p>
+          This version uses a canvas game loop, parallax rendering, particle feedback, responsive controls,
+          saved high score, and keyboard-accessible UI.
+        </p>
+      </section>
+    </aside>
+    </section>
+
+    <section id="about" class="website-section">
+      <div class="section-heading">
+        <span class="eyebrow">Project Website</span>
+        <h2>About the Game</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <h3>Purpose</h3>
+          <p>Orbit Rescue is an arcade-style browser game built to demonstrate AI-assisted coding, testing, revision, and explanation.</p>
+        </article>
+        <article>
+          <h3>Gameplay</h3>
+          <p>The player pilots a rescue drone, collects 10 energy pods or survives the 3-minute mission timer, avoids debris, uses dash, charges a blast ability, repairs shields, and tries to beat the saved high score.</p>
+        </article>
+        <article>
+          <h3>Technology</h3>
+          <p>The project uses HTML, CSS, JavaScript, Canvas API animation, keyboard input, touch controls, localStorage, and responsive layout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="evidence" class="website-section">
+      <div class="section-heading">
+        <span class="eyebrow">Assignment Requirements</span>
+        <h2>Project Evidence</h2>
+      </div>
+      <div class="evidence-list">
+        <a href="AI_PROCESS_LOG.md">AI Process Log</a>
+        <a href="CODE_DESIGN_EXPLANATION.md">Code Design Explanation</a>
+        <a href="FINAL_SUBMISSION_CHECKLIST.md">Final Submission Checklist</a>
+        <a href="PRESENTATION_SLIDES.md">Presentation Notes</a>
+      </div>
+    </section>
+
+    <section id="submit" class="website-section submit-section">
+      <div>
+        <span class="eyebrow">Google Classroom Upload</span>
+        <h2>How to Submit</h2>
+        <p>Upload the entire project folder or a compressed zip of the folder. The game runs from <strong>index.html</strong>, and the required written evidence is included as Markdown files.</p>
+      </div>
+      <div class="submit-card">
+        <h3>Teacher Demo Path</h3>
+        <code>orbit-rescue/index.html</code>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
