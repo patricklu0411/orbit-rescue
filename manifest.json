@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Orbit Rescue",
+  "version": "1.0.0",
+  "description": "A browser arcade rescue game built for the AP CSA AI Coding project.",
+  "action": {
+    "default_title": "Orbit Rescue",
+    "default_popup": "popup.html"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}

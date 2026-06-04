@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit Rescue AI Process Log Slides</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #061018;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f2f7f8;
+    }
+
+    .deck {
+      display: grid;
+      gap: 24px;
+      padding: 24px;
+      justify-items: center;
+    }
+
+    .slide {
+      width: 1280px;
+      height: 720px;
+      padding: 52px 64px;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(84, 229, 232, 0.2), transparent 330px),
+        radial-gradient(circle at 84% 82%, rgba(255, 209, 102, 0.16), transparent 300px),
+        linear-gradient(135deg, #071018 0%, #111d26 58%, #17130f 100%);
+      border: 1px solid rgba(145, 202, 213, 0.26);
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+    }
+
+    .slide::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 5px);
+      opacity: 0.35;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 24px;
+    }
+
+    .eyebrow {
+      color: #54e5e8;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 46px;
+      line-height: 1.04;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      align-content: start;
+    }
+
+    .card {
+      min-height: 132px;
+      padding: 17px 19px;
+      border: 1px solid rgba(145, 202, 213, 0.25);
+      border-radius: 10px;
+      background: rgba(8, 17, 24, 0.72);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.24);
+    }
+
+    .card.wide {
+      grid-column: 1 / -1;
+      min-height: 102px;
+    }
+
+    .card strong {
+      display: block;
+      color: #ffd166;
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      margin: 0;
+      color: #c7d4da;
+      font-size: 18px;
+      line-height: 1.36;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .deck {
+        padding: 0;
+        gap: 0;
+      }
+
+      .slide {
+        border: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <section class="slide">
+      <div class="content">
+        <header>
+          <div class="eyebrow">AI Process Log • Entry 1</div>
+          <h1>Building the First Version</h1>
+        </header>
+        <div class="grid">
+          <div class="card"><strong>Prompt I Used</strong><p>Create a browser-based arcade game for an AP CSA AI coding project using HTML, CSS, JavaScript, and canvas.</p></div>
+          <div class="card"><strong>What AI Gave Me</strong><p>A first working game with a player, collectibles, obstacles, score, shield health, and win/loss conditions.</p></div>
+          <div class="card"><strong>What Worked</strong><p>The basic game was playable and met the assignment requirement for an interactive program.</p></div>
+          <div class="card"><strong>What Needed Fixing</strong><p>The first version looked too simple and did not feel polished enough for a final demo.</p></div>
+          <div class="card wide"><strong>What I Changed / Learned</strong><p>I asked for a stronger visual direction with better controls and effects. I learned that a working program still needs revision before it feels complete.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="content">
+        <header>
+          <div class="eyebrow">AI Process Log • Entry 2</div>
+          <h1>Researching Better Game Design</h1>
+        </header>
+        <div class="grid">
+          <div class="card"><strong>Prompt I Used</strong><p>Find industry-level frontend and game-development practices that would make this project better.</p></div>
+          <div class="card"><strong>What AI Gave Me</strong><p>Ideas like requestAnimationFrame, delta-time movement, visual feedback, game states, responsive layout, and keyboard accessibility.</p></div>
+          <div class="card"><strong>What Worked</strong><p>The research gave the upgrade a clear direction instead of just adding random features.</p></div>
+          <div class="card"><strong>What Needed Fixing</strong><p>Some professional ideas, like a full game engine or build system, would be too much for this assignment.</p></div>
+          <div class="card wide"><strong>What I Changed / Learned</strong><p>I kept the project dependency-free but applied the useful practices. I learned that professional design means choosing the right amount of complexity.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="content">
+        <header>
+          <div class="eyebrow">AI Process Log • Entry 3</div>
+          <h1>Adding Visual Feedback</h1>
+        </header>
+        <div class="grid">
+          <div class="card"><strong>Prompt I Used</strong><p>Upgrade the game so it has better visual feedback and more interactive gameplay.</p></div>
+          <div class="card"><strong>What AI Gave Me</strong><p>Parallax stars, nebula backgrounds, orbit lines, particle bursts, screen shake, shield rings, dash trails, combo scoring, shield cells, and a timer.</p></div>
+          <div class="card"><strong>What Worked</strong><p>The game became more exciting because collecting, dashing, and taking damage all produce immediate feedback.</p></div>
+          <div class="card"><strong>What Needed Fixing</strong><p>Too many animated effects could distract the player or hurt performance.</p></div>
+          <div class="card wide"><strong>What I Changed / Learned</strong><p>I kept effects lightweight and added reduced-motion awareness. I learned that visuals should support gameplay, not just decorate it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="content">
+        <header>
+          <div class="eyebrow">AI Process Log • Entry 4</div>
+          <h1>Improving Controls</h1>
+        </header>
+        <div class="grid">
+          <div class="card"><strong>Prompt I Used</strong><p>Improve controls and make the game easier to demo on different devices.</p></div>
+          <div class="card"><strong>What AI Gave Me</strong><p>WASD, arrow keys, Shift dash, Space pause, R restart, clickable buttons, and a small-screen touch pad.</p></div>
+          <div class="card"><strong>What Worked</strong><p>The project can now be demonstrated with keyboard, mouse, or touch controls.</p></div>
+          <div class="card"><strong>What Needed Fixing</strong><p>Arrow keys and Space could scroll the browser page instead of only controlling the game.</p></div>
+          <div class="card wide"><strong>What I Changed / Learned</strong><p>I added event.preventDefault() for those keys. I learned that input has to be tested in the actual browser.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="content">
+        <header>
+          <div class="eyebrow">AI Process Log • Entry 5</div>
+          <h1>Preparing the Final Submission</h1>
+        </header>
+        <div class="grid">
+          <div class="card"><strong>Prompt I Used</strong><p>Update all assignment materials so the final submission explains the upgraded project clearly.</p></div>
+          <div class="card"><strong>What AI Gave Me</strong><p>Revisions to the README, code explanation, process log, final checklist, and presentation outline.</p></div>
+          <div class="card"><strong>What Worked</strong><p>The written materials now match the game features and the assignment rubric.</p></div>
+          <div class="card"><strong>What Needed Fixing</strong><p>Some explanations were too broad and needed specific examples from the actual project.</p></div>
+          <div class="card wide"><strong>What I Changed / Learned</strong><p>I added details about the game loop, collisions, dash cooldown, high score, visual feedback, and debugging. I learned that I need to understand AI-assisted code well enough to explain it.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

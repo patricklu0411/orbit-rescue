@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f2f7f8;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(84, 229, 232, 0.2), transparent 180px),
+    linear-gradient(135deg, #071018, #111d26 60%, #17130f);
+}
+
+.popup {
+  padding: 18px;
+}
+
+span {
+  color: #54e5e8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: 28px;
+}
+
+p {
+  margin: 0 0 16px;
+  color: #c7d4da;
+  line-height: 1.4;
+}
+
+button {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid rgba(84, 229, 232, 0.55);
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(255, 209, 102, 0.25), rgba(22, 39, 50, 0.98));
+  color: #ffffff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+  outline: 2px solid #54e5e8;
+  outline-offset: 2px;
+}
